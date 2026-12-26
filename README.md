@@ -132,3 +132,7 @@ Enter item code: 501
 - Updating quantity and price  
 - Deleting items  
 - Saving changes to JSON
+
+## Licence
+
+MIT, see `LICENSE`. Copyright (c) 2026 saiftherehman.
